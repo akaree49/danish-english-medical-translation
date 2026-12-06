@@ -1,3 +1,0 @@
-Direction,Model,Test_Sentences,BLEU,chrF,BERTScore_Precision,BERTScore_Recall,BERTScore_F1,Char_Length_Ratio,Word_Length_Ratio
-da->en,Opus-MT (original),1500,38.50,63.22,0.9500,0.9482,0.9491,1.01,1.03
-en->da,Opus-MT (original),1500,33.98,62.06,0.8711,0.8709,0.8708,1.03,1.03
